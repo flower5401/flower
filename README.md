@@ -4,7 +4,7 @@ A tiny page: type a name, and a bouquet of glowing ASCII peonies blooms with tha
 
 - **Animation:** *Luminous Peonies* by [diamondart.dev](https://halilcolak.com/en/kaynak-kodlar/isiktan-sakayiklar) (Halil Çolak) — the exact animation from his TikTok, used with credit.
 - **Page:** plain HTML/CSS/JS, no frameworks, no external requests. Fonts (Cormorant Garamond italic + Jost) are self-hosted.
-- **Link:** https://adelgm5401.github.io/flower/
+- **Link:** https://flower5401.github.io/flower/
 
 ## Use
 - Plain link → the visitor types her name first.
